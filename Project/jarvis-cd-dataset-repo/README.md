@@ -32,7 +32,7 @@
 1. Clone the repository:
 
    ```
-   git clone https://github.com/yourusername/jarvis-cd-dataset-repo.git
+   git clone https://github.com/zblancojaime/llm-training/tree/main
    ```
 
 2. Navigate to the project directory:
