@@ -1,0 +1,16 @@
+# This file defines attributes for pathnames in the repository, such as text file handling and merge strategies.
+
+*.py text
+*.json text
+*.md text
+*.txt text
+
+*.py linguist-language=Python
+*.json linguist-language=JSON
+*.md linguist-language=Markdown
+*.txt linguist-language=Text
+
+data/dataset.json merge=union
+docs/*.md merge=union
+scripts/*.py merge=union
+tests/*.py merge=union
